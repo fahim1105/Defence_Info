@@ -75,9 +75,6 @@ export default function AdminLogin() {
             </button>
           </form>
 
-          <div className="mt-6 pt-5 border-t border-white/10 text-center">
-            <p className="text-xs text-gray-600">Default: admin / admin1234</p>
-          </div>
         </div>
 
         <div className="text-center mt-4">
